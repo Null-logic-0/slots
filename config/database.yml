@@ -21,9 +21,13 @@ test:
 
 production:
   primary: &primary_production
-    <<: *default
-    database: slots_production
-    username: slots
+    adapter: postgresql
+    encoding: unicode
+    max_connections: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+    host: dpg-d5pk3cbvbchc73987010-a
+    port: 5432
+    username: slots_db_user
+    database: slots_db
     password: <%= ENV["DB_PASSWORD"] %>
   cache:
     <<: *primary_production
