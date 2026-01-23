@@ -13,6 +13,14 @@ the implementation of game logic, state management, and user interaction within 
 * **Web Interface:** Responsive UI for user interaction.
 * **Modern Asset Management:** Utilizes modern Rails frontend tools.
 
+
+
+https://github.com/user-attachments/assets/f2ed1298-5bcd-4a06-a16c-f68ea66beb4b
+
+
+
+
+
 ## 🛠 Tech Stack
 
 * **Backend:** Ruby on Rails
