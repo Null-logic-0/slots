@@ -13,13 +13,7 @@ the implementation of game logic, state management, and user interaction within 
 * **Web Interface:** Responsive UI for user interaction.
 * **Modern Asset Management:** Utilizes modern Rails frontend tools.
 
-
-
 https://github.com/user-attachments/assets/f2ed1298-5bcd-4a06-a16c-f68ea66beb4b
-
-
-
-
 
 ## 🛠 Tech Stack
 
@@ -51,19 +45,26 @@ Alternatively, you can use **Docker** to run the application without installing 
    bundle install
    ```
 
-3. **Setup the database:**
+3. **Create .env file:**
+
+   PG_PASSWORD=your-local-db-password
+
+   DATABASE_URL=your-production-db-password
+
+
+4. **Setup the database:**
     ```bash
     rails db:create
     rails db:migrate
     ```
 
-4. **Start the development server:**
+5. **Start the development server:**
    Since a `Procfile.dev` is present, use the provided bin script for the most robust development experience:
     ```bash
     rails s
     ```
 
-5. **Visit the app:**
+6. **Visit the app:**
    Open your browser and navigate to `http://localhost:3000`
 
 
