@@ -1,24 +1,61 @@
-# README
+# Ruby Slots
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+**Ruby Slots** is a Ruby on Rails application designed to simulate a slot machine experience. This project demonstrates
+the implementation of game logic, state management, and user interaction within a Rails environment.
 
-Things you may want to cover:
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Ruby Version](https://img.shields.io/badge/Ruby-4.0.0-red.svg)](https://www.ruby-lang.org/)
+[![Rails Version](https://img.shields.io/badge/Rails-8.1.2-red.svg)](https://rubyonrails.org/)
 
-* Ruby version
+## 🚀 Features
 
-* System dependencies
+* **Slot Machine Logic:** Core mechanics for spinning reels and calculating payout lines.
+* **Web Interface:** Responsive UI for user interaction.
+* **Modern Asset Management:** Utilizes modern Rails frontend tools.
 
-* Configuration
+## 🛠 Tech Stack
 
-* Database creation
+* **Backend:** Ruby on Rails
+* **Database:** PostgreSQL
+* **Frontend:** HTML5, tailwindcss, JavaScript
 
-* Database initialization
+## 📋 Prerequisites
 
-* How to run the test suite
+Before you begin, ensure you have the following installed on your machine:
 
-* Services (job queues, cache servers, search engines, etc.)
+* [Ruby](https://www.ruby-lang.org/en/documentation/installation/) (Version specified in `.ruby-version`)
+* [PostgreSQL](https://www.postgresql.org/download/)
 
-* Deployment instructions
+Alternatively, you can use **Docker** to run the application without installing these dependencies locally.
 
-* ...
+## ⚙️ Installation & Setup
+
+### Option 1: Local Setup
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Null-logic-0/slots.git
+   cd slots
+   ```
+
+2. **Install Ruby dependencies:**
+   ```bash
+   bundle install
+   ```
+
+3. **Setup the database:**
+    ```bash
+    rails db:create
+    rails db:migrate
+    ```
+
+4. **Start the development server:**
+   Since a `Procfile.dev` is present, use the provided bin script for the most robust development experience:
+    ```bash
+    rails s
+    ```
+
+5. **Visit the app:**
+   Open your browser and navigate to `http://localhost:3000`
+
+
