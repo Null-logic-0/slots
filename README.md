@@ -47,9 +47,9 @@ Alternatively, you can use **Docker** to run the application without installing 
 
 3. **Create .env file:**
 
-   PG_PASSWORD=your-local-db-password
+         PG_PASSWORD=your-local-db-password
 
-   DATABASE_URL=your-production-db-password
+         DATABASE_URL=your-production-db-password
 
 
 4. **Setup the database:**
