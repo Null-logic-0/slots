@@ -1,0 +1,45 @@
+<div id="slots" class="bg-black p-4 rounded-xl border-4 border-gray-700 shadow-[inset_0_0_20px_rgba(0,0,0,1)] relative overflow-hidden h-46">
+
+  <div class="absolute inset-0 bg-gradient-to-b from-white/10 to-transparent pointer-events-none z-20 rounded-lg"></div>
+  <div class="absolute inset-0 bg-[linear-gradient(rgba(18,16,16,0)_50%,rgba(0,0,0,0.25)_50%),linear-gradient(90deg,rgba(255,0,0,0.06),rgba(0,255,0,0.02),rgba(0,0,255,0.06))] z-20 bg-[length:100%_4px,6px_100%] pointer-events-none opacity-20"></div>
+
+  <div class="absolute top-[50%] left-0 w-full h-1 bg-red-600/80 z-30 shadow-[0_0_10px_red] translate-y-[-50%]"></div>
+
+  <div class="grid grid-cols-3 gap-3 relative z-10 h-full ">
+
+    <% spin.values.each_with_index do |value, index| %>
+      <div
+        data-controller="slot-spinner"
+        data-slot-spinner-number-value="<%= value %>"
+        class="h-full w-full bg-gradient-to-b from-gray-200 via-white to-gray-300 rounded border-x-2 border-gray-400 overflow-hidden shadow-[inset_0_5px_15px_rgba(0,0,0,0.3)] relative">
+
+        <div class="absolute inset-x-0 top-0 h-6 bg-gradient-to-b from-gray-500/50 to-transparent z-10 pointer-events-none"></div>
+        <div class="absolute inset-x-0 bottom-0 h-6 bg-gradient-to-t from-gray-500/50 to-transparent z-10 pointer-events-none"></div>
+
+        <div data-slot-spinner-target="strip" class="flex flex-col will-change-transform" style="transform: translateY(0);">
+
+          <% 5.times do %>
+            <!-- Icon 1: Seven -->
+            <div class="h-32 flex items-center justify-center p-2 border-b border-gray-300/30">
+              <%= image_tag "seven.png", class: "h-20 w-auto object-contain" %>
+            </div>
+
+            <!-- Icon 2: Cherries -->
+            <div class="h-32 flex items-center justify-center p-2 border-b border-gray-300/30">
+              <%= image_tag "cherries.png", class: "h-20 w-auto object-contain" %>
+            </div>
+
+            <!-- Icon 3: Ruby -->
+            <div class="h-32 flex items-center justify-center p-2 border-b border-gray-300/30">
+              <%= image_tag "ruby.png", class: "h-20 w-auto object-contain " %>
+            </div>
+
+          <% end %>
+        </div>
+
+      </div>
+    <% end %>
+  </div>
+</div>
+
+

@@ -1,0 +1,11 @@
+<%= render "spins/decorative_bulbs" %>
+
+<%= render "spins/header" %>
+
+<!-- The Screen / Slots Container -->
+<%= turbo_frame_tag "slots" do %>
+  <%= render "spins/slots", spin: @spin %>
+<% end %>
+
+<!-- Control Panel / Bottom Area -->
+<%= render "spins/control_panel" %>

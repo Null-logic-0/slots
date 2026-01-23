@@ -1,0 +1,20 @@
+<div class="mt-8 bg-gradient-to-b from-red-900 to-black rounded-xl p-6 border-t-4 border-red-600 shadow-inner flex flex-col items-center relative overflow-hidden">
+
+  <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] pointer-events-none"></div>
+
+  <%= turbo_frame_tag "deposit" do %>
+    <%= render "spins/deposit", deposit: @deposit %>
+  <% end %>
+
+
+  <div class="w-full flex items-center justify-between px-4 z-10 ">
+
+    <%= render "spins/bet_value" %>
+
+    <%= render "spins/big_spin_button" %>
+
+    <%= render "spins/reset_button" %>
+
+  </div>
+
+</div>

@@ -1,0 +1,96 @@
+<% if spin.jackpot_symbol.present? && spin.jackpot_amount.present? %>
+  <div
+    class="fixed inset-0 z-50 flex  items-center justify-center overflow-hidden"
+    style="perspective: 1000px;">
+
+    <div class="absolute inset-0 bg-black/80 backdrop-blur-sm transition-opacity duration-500"></div>
+
+    <div class="absolute inset-0 flex items-center justify-center opacity-30 pointer-events-none overflow-hidden">
+      <div class="w-[200vw] h-[200vw] bg-[conic-gradient(from_0deg_at_50%_50%,transparent_0deg,transparent_10deg,#fbbf24_20deg,transparent_30deg,transparent_40deg,#fbbf24_50deg,transparent_60deg,transparent_70deg,#fbbf24_80deg,transparent_90deg,transparent_100deg,#fbbf24_110deg,transparent_120deg,transparent_130deg,#fbbf24_140deg,transparent_150deg,transparent_160deg,#fbbf24_170deg,transparent_180deg,transparent_190deg,#fbbf24_200deg,transparent_210deg,transparent_220deg,#fbbf24_230deg,transparent_240deg,transparent_250deg,#fbbf24_260deg,transparent_270deg,transparent_280deg,#fbbf24_290deg,transparent_300deg,transparent_310deg,#fbbf24_320deg,transparent_330deg,transparent_340deg,#fbbf24_350deg,transparent_360deg)] animate-[spin_20s_linear_infinite]"></div>
+    </div>
+
+
+    <div class="absolute w-[600px] h-[600px] animate-[spin_8s_linear_infinite] pointer-events-none z-40">
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-6">
+        <div class="w-16 h-16 bg-gradient-to-br from-yellow-300 via-yellow-500 to-yellow-700 rounded-full border-4 border-yellow-200 shadow-[0_0_15px_gold] animate-[spin_1s_linear_infinite_reverse] flex items-center justify-center">
+          <span class="text-yellow-900 font-bold text-xl">$</span>
+        </div>
+      </div>
+      <div class="absolute top-1/2 right-0 translate-x-6 -translate-y-1/2">
+        <div class="w-16 h-16 bg-gradient-to-br from-yellow-300 via-yellow-500 to-yellow-700 rounded-full border-4 border-yellow-200 shadow-[0_0_15px_gold] animate-[spin_1.5s_linear_infinite_reverse] flex items-center justify-center">
+          <span class="text-yellow-900 font-bold text-xl">$</span>
+        </div>
+      </div>
+      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-6">
+        <div class="w-16 h-16 bg-gradient-to-br from-yellow-300 via-yellow-500 to-yellow-700 rounded-full border-4 border-yellow-200 shadow-[0_0_15px_gold] animate-[spin_1.2s_linear_infinite_reverse] flex items-center justify-center">
+          <span class="text-yellow-900 font-bold text-xl">$</span>
+        </div>
+      </div>
+      <div class="absolute top-1/2 left-0 -translate-x-6 -translate-y-1/2">
+        <div class="w-16 h-16 bg-gradient-to-br from-yellow-300 via-yellow-500 to-yellow-700 rounded-full border-4 border-yellow-200 shadow-[0_0_15px_gold] animate-[spin_2s_linear_infinite_reverse] flex items-center justify-center">
+          <span class="text-yellow-900 font-bold text-xl">$</span>
+        </div>
+      </div>
+      <div class="absolute top-[15%] right-[15%]">
+        <div class="w-12 h-12 bg-gradient-to-br from-yellow-300 via-yellow-500 to-yellow-700 rounded-full border-2 border-yellow-200 shadow-[0_0_15px_gold] animate-[spin_3s_linear_infinite_reverse] flex items-center justify-center">
+          <span class="text-yellow-900 font-bold text-lg">$</span>
+        </div>
+      </div>
+      <div class="absolute bottom-[15%] left-[15%]">
+        <div class="w-12 h-12 bg-gradient-to-br from-yellow-300 via-yellow-500 to-yellow-700 rounded-full border-2 border-yellow-200 shadow-[0_0_15px_gold] animate-[spin_3s_linear_infinite_reverse] flex items-center justify-center">
+          <span class="text-yellow-900 font-bold text-lg">$</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative z-50 bg-gradient-to-b from-red-800 to-red-950 p-1 rounded-3xl shadow-[0_0_50px_rgba(255,215,0,0.6)] ">
+
+      <div class="bg-[url('https://www.transparenttextures.com/patterns/black-scales.png')] bg-black/50 rounded-[20px] border-4 border-yellow-400 p-10 text-center relative overflow-hidden">
+
+        <div class="absolute top-0 left-[-100%] w-1/2 h-full bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-12 animate-[shimmer_2s_infinite]"></div>
+
+        <h2 class="text-yellow-200 text-sm font-bold tracking-[0.5em] uppercase mb-2 animate-pulse">Congratulations</h2>
+
+        <div class="relative inline-block py-6">
+          <h1 class="font-black text-7xl md:text-8xl italic uppercase text-transparent bg-clip-text bg-gradient-to-b from-yellow-100 via-yellow-300 to-yellow-600 drop-shadow-[0_5px_0_rgb(180,83,9)] transform -rotate-2">
+            🎉 JACKPOT <br/> <%= @spin.jackpot_symbol %> 🎉
+          </h1>
+          <div class="absolute -top-6 -left-6 bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full border-2 border-white rotate-[-15deg] shadow-lg">
+            YOU HIT!
+          </div>
+        </div>
+
+        <!-- Amount Display  -->
+        <div class="mt-6 mb-8">
+          <div class="bg-black/60 border border-yellow-600/50 rounded-lg py-2 px-6 inline-block shadow-inner">
+          <span class="text-4xl font-mono text-green-400 drop-shadow-[0_0_8px_rgba(74,222,128,0.8)]">
+            <%= number_to_currency(@spin.jackpot_amount, precision: 0) %>
+          </span>
+          </div>
+        </div>
+
+
+        <button
+
+          type="button"
+          onclick="this.closest('.fixed').remove()"
+          class="group cursor-pointer relative inline-flex items-center justify-center px-8 py-3 font-bold text-white
+      transition-all duration-200 bg-gradient-to-b from-yellow-500 to-yellow-700 font-serif tracking-widest uppercase
+      rounded-full hover:from-yellow-400 hover:to-yellow-600 hover:scale-105 hover:shadow-[0_0_20px_gold] border-2
+      border-yellow-300 ring-4 ring-yellow-900/50"
+        >
+          Collect Win
+        </button>
+
+      </div>
+    </div>
+  </div>
+
+  <audio
+    id="jackpot_audio"
+    data-jackpot-target="jackpot"
+    src="/audio/success.mp3"
+    preload="auto">
+  </audio>
+<% end %>
+
